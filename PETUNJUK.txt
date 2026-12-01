@@ -1,0 +1,15 @@
+WEBGIS SEKOLAH DAN TRANSPORTASI PUBLIK – 3 WIDGET
+
+1. Ekstrak seluruh ZIP (Extract All).
+2. Buka folder WebGIS dan klik dua kali index.html dengan Chrome/Edge.
+3. Jangan memindahkan index.html keluar dari folder resources, layers, styles, images, dan webfonts.
+4. Edit index.html jika ingin mengubah tampilan atau fungsi widget.
+5. Gunakan internet untuk basemap daring dan logo Jakarta. Data vektor, CSS, ikon dan JavaScript sudah disertakan.
+
+Cari: ketik SMA atau ASEAN, lalu klik hasil.
+Basemap: pilih ESRI Gray, OpenStreetMap, atau Esri World Imagery.
+Buffer: pilih ASEAN – Stasiun MRT, radius 500 meter, lalu Analisis buffer.
+Data asli: 854 fitur sekolah dan 26 titik stasiun. Fitur sekolah tidak selalu berarti institusi unik.
+Buffer: jarak lurus ke geometri sekolah, bukan jarak melalui jaringan jalan.
+
+Pengujian: fungsi ketiga widget diuji dengan data dan skrip asli di Chromium melalui halaman uji yang memuat aset lokal di memori. Layanan basemap internet tidak diuji.
